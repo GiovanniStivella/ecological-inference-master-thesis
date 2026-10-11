@@ -1,0 +1,19 @@
+\documentclass[border=6pt]{standalone}
+\usepackage{booktabs}
+\usepackage{caption}
+\captionsetup{font=small, labelfont=bf, skip=6pt}
+
+\begin{document}
+\begin{minipage}{10cm}
+\centering
+\begin{tabular}{rrrrr}
+  \hline
+ & Estimate & Std. Error & t value & Pr(>|t|) \\ 
+  \hline
+(Intercept) & 0.213 & 0.018 & 12.167 & 0.000 \\ 
+  high\_income & 0.419 & 0.032 & 13.078 & 0.000 \\ 
+   \hline
+\end{tabular}
+  \captionof*{table}{Coefficients of naive OLS regression.}
+\end{minipage}
+\end{document}

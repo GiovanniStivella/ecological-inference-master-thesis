@@ -1,14 +1,14 @@
 # Fdb version 4
-["bibtex /Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main"] 1789077485.45958 "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.aux" "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.bbl" "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main" 1789077487.60183 0
+["bibtex /Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main"] 1791719871.43063 "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.aux" "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.bbl" "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main" 1791719873.66251 0
   "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/ecological_inference_us_election.bib" 1787142984.28103 3156 db6277c170716d5710ccc4e3ce35ab7c ""
-  "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main-blx.bib" 1789077487.25541 343 0a4f6a26b44ccbe6eb871dd9d2f46d2c "pdflatex"
-  "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.aux" 1789077487.25183 22745 70d11ef1deea7a4735202dad05a95e58 "pdflatex"
+  "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main-blx.bib" 1791719873.3159 343 0a4f6a26b44ccbe6eb871dd9d2f46d2c "pdflatex"
+  "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.aux" 1791719873.31208 22745 70d11ef1deea7a4735202dad05a95e58 "pdflatex"
   "/usr/local/texlive/2025/texmf-dist/bibtex/bst/biblatex/biblatex.bst" 1711143581 65510 b1f696b0241395385f422f67543c37fd ""
   (generated)
   "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.bbl"
   "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.blg"
   (rewritten before read)
-["pdflatex"] 1789077485.54759 "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.tex" "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.pdf" "main" 1789077487.60202 0
+["pdflatex"] 1791719871.52204 "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.tex" "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.pdf" "main" 1791719873.66272 0
   "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/Copertina.tex" 1789075216.25655 2420 385554f72464f885d80100a3d32e8bbd ""
   "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/Images/Census_sets/census_sets_v2.pdf" 1787142123.81662 42205 2d1ee6b592848b12c53478f6264ce41b ""
   "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/Images/Sant'anna_cerchio_NEG_COL_ITA.pdf" 1776331694.33 67453 e91f99e42ab0f90e5ad0f9086d59d0fd ""
@@ -42,12 +42,12 @@
   "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/Sections/Introduction.tex" 1789075555.97101 12336 166a2fa8cf332091b1814570cff881ed ""
   "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/Sections/Model.tex" 1789076058.65246 3904 6df7c46b22e6f886ceb62f3b88dccb44 ""
   "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/Sections/Notation.tex" 1789075970.80433 14024 70500c54cd7aa48ff3430424d13c9974 ""
-  "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.aux" 1789077487.25183 22745 70d11ef1deea7a4735202dad05a95e58 "pdflatex"
-  "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.bbl" 1789077485.54204 9226 7dfac4b4c11c20d2675f7d2e1bfd4da4 "bibtex /Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main"
-  "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.out" 1789077487.25452 5971 3289bd01a27a393585fea9fa8e8b3bee "pdflatex"
-  "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.run.xml" 1789077487.25594 2584 9449f6a19974207929e4ad52014c0c84 "pdflatex"
-  "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.tex" 1789077391.19988 5120 630c07d5a4fab276794b1d02a395e95f ""
-  "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.toc" 1789077487.25598 3840 130f41411b5873976fc8629f33a413ff "pdflatex"
+  "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.aux" 1791719873.31208 22745 70d11ef1deea7a4735202dad05a95e58 "pdflatex"
+  "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.bbl" 1791719871.51629 9226 7dfac4b4c11c20d2675f7d2e1bfd4da4 "bibtex /Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main"
+  "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.out" 1791719873.31496 5971 3289bd01a27a393585fea9fa8e8b3bee "pdflatex"
+  "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.run.xml" 1791719873.31646 2584 9449f6a19974207929e4ad52014c0c84 "pdflatex"
+  "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.tex" 1791719867.62452 5120 630c07d5a4fab276794b1d02a395e95f ""
+  "/Users/giovannistivella/Documents/Università/UniPi/Magistrale/ecological-inference-master-thesis/Paper/main.toc" 1791719873.31651 3840 130f41411b5873976fc8629f33a413ff "pdflatex"
   "/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc" 1254269338 2375 baa924870cfb487815765f9094cf3728 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-mathex.enc" 1202520719 3486 c7eadf5dcc57b3b2d11736679f6636ba ""
   "/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-mathit.enc" 1202520719 2405 5dcf2c1b967ee25cc46c58cd52244aed ""

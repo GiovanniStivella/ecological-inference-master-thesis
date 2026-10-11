@@ -1,0 +1,19 @@
+\documentclass[border=6pt]{standalone}
+\usepackage{booktabs}
+\usepackage{caption}
+\captionsetup{font=small, labelfont=bf, skip=6pt}
+
+\begin{document}
+\begin{minipage}{10cm}
+  \centering
+\begin{tabular}{llrrrr}
+  \hline
+predictor & outcome & estimate & std.error & conf.low & conf.high \\ 
+  \hline
+high\_income & outcome & 0.504 & 0.018 & 0.469 & 0.539 \\ 
+  low\_income & outcome & 0.341 & 0.011 & 0.319 & 0.363 \\ 
+   \hline
+\end{tabular}
+  \captionof*{table}{Semiparametric estimation (seine).}
+\end{minipage}
+\end{document}

@@ -1,0 +1,23 @@
+\documentclass[border=6pt]{standalone}
+\usepackage{booktabs}
+\usepackage{caption}
+\captionsetup{font=small, labelfont=bf, skip=6pt}
+
+\begin{document}
+\begin{minipage}{10cm}
+\centering
+\begin{tabular}{rrrrr}
+  \hline
+ & Estimate & Std. Error & t value & Pr(>|t|) \\ 
+  \hline
+(Intercept) & 0.194 & 0.008 & 24.466 & 0.000 \\ 
+  high\_income & 0.425 & 0.021 & 20.210 & 0.000 \\ 
+  area\_North & 0.504 & 0.019 & 26.901 & 0.000 \\ 
+  area\_Centre & 0.118 & 0.013 & 9.002 & 0.000 \\ 
+  high\_income:area\_North & -0.528 & 0.032 & -16.413 & 0.000 \\ 
+  high\_income:area\_Centre & -0.437 & 0.029 & -15.033 & 0.000 \\ 
+   \hline
+\end{tabular}
+\captionof*{table}{Coefficients of regression with interactions with covariates} 
+\end{minipage}
+\end{document}
